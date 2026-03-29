@@ -1,0 +1,16 @@
+services:
+  carbonio-imap-hotfix:
+    image: lucaslive974/carbonio-imap-hotfix
+    container_name: carbonio-imap-hotfix
+    ports:
+      - "993:9993"
+    volumes:
+      - /home/lucaslima/Trabalho/ssl:/usr/bin/app/ssl
+    environment:
+      - NODE_ENV=production
+      - SSL_KEY_PATH=./ssl/private.key
+      - SSL_CERT_PATH=./ssl/fullchain.crt
+      - CARBONIO_DNS=CARBONIO_DNS
+      - CARBONIO_IMAP_PORT=993
+      - IS_SSL_DISABLED=false
+    restart: unless-stopped

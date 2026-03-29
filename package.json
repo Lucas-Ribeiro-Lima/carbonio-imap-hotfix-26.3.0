@@ -1,0 +1,20 @@
+{
+  "name": "carbonio-imap-hotfix",
+  "version": "1.0.0",
+  "description": "Carbonio hotfix to imap iphone errors",
+  "homepage": "https://github.com/Lucas-Ribeiro-Lima/carbonio-imap-hotfix-26.3.0#readme",
+  "bugs": {
+    "url": "https://github.com/Lucas-Ribeiro-Lima/carbonio-imap-hotfix-26.3.0/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lucas-Ribeiro-Lima/carbonio-imap-hotfix-26.3.0.git"
+  },
+  "license": "ISC",
+  "author": "Lucas-Ribeiro-Lima",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "main": "node main.js"
+  }
+}
